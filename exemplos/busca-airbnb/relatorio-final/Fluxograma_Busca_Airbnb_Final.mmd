@@ -1,0 +1,24 @@
+flowchart TD
+  A([Início: visitante sem login<br/>Produção, 22/12/2026]) --> B[Abrir a página inicial<br/>Tela 1]
+  B --> C{Destino informado?}
+  C -- Válido: Pirenópolis --> D[CT01 Sugestão de destino<br/>Tela 2]
+  C -- Inexistente --> E[CT05 Mais de mil resultados pelo mundo, sem aviso<br/>Telas 17 e 18<br/>Falhou: Evolutiva]
+  C -- Vazio --> F[CT09 Busca por perto: 5 de 5 repetições<br/>Telas 27 a 33]
+  D --> G[CT02 Datas passadas e invertidas tratadas<br/>Telas 3 e 6 a 9]
+  G --> H[CT03 Mínimo de hóspedes<br/>Telas 10 a 12]
+  H --> I[CT04 Máximo 16, 5 bebês, 5 animais<br/>Telas 13 a 16]
+  I --> J[CT01 Resultados iguais ao pedido<br/>Telas 4 e 5]
+  J --> K{Filtro de preço}
+  K -- 600 a 1.500 --> L[CT06 24 de 24 preços na faixa<br/>Telas 19 e 20]
+  K -- Mínimo maior que máximo --> M[CT07 Máximo trocado por 3.005, sem aviso<br/>Telas 21 e 22<br/>Falhou: Evolutiva]
+  J --> N{Dados inválidos na URL}
+  N -- Datas --> O[CT08 Datas ignoradas: Qualquer semana<br/>Telas 23 e 24]
+  N -- 17 hóspedes --> P[CT08 Busca aceita: 89 resultados<br/>Telas 25 e 26<br/>Falhou: Erro]
+  E & F & L & M & O & P --> Z([Relatório final: Reprovado])
+  J -.-> R[Reserva e pagamento<br/>Fora do escopo]
+  classDef ok fill:#D9F0E1,stroke:#1E7B45,color:#123
+  classDef falha fill:#F9D9D9,stroke:#B3261E,color:#311
+  classDef fora fill:#EEE,stroke:#777,stroke-dasharray:5 5,color:#444
+  class D,F,G,H,I,J,L,O ok
+  class E,M,P falha
+  class R fora

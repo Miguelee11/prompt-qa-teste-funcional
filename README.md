@@ -17,8 +17,13 @@ Prompt que transforma evidências de um teste funcional (prints, vídeo de execu
 ```
 prompt.md               # Prompt completo
 modelo-solicitacao.md   # Formulário para preencher a cada teste + orientações de gravação
+exemplos/               # Testes feitos com o prompt
 README.md               # Este arquivo
 ```
+
+## Veja um exemplo
+
+**[Teste de caixa preta na busca do Airbnb](exemplos/busca-airbnb/README.md):** 9 cenários com evidências, 3 achados classificados e fluxograma. É um exercício independente, sem vínculo com a empresa.
 
 ## Como usar
 

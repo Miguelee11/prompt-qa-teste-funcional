@@ -23,7 +23,7 @@ README.md               # Este arquivo
 
 ## Veja um exemplo
 
-**[Teste de caixa preta na busca do Airbnb](exemplos/busca-airbnb/README.md):** 9 cenários com evidências, 3 achados classificados e fluxograma. É um exercício independente, sem vínculo com a empresa.
+**[Teste de caixa preta na busca do Airbnb](exemplos/busca-airbnb/README.md):** as três etapas do padrão, com documento prévio, relatório final com veredito e relatório de achados. É um exercício independente, sem vínculo com a empresa.
 
 ## Como usar
 

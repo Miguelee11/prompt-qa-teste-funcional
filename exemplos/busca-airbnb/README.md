@@ -4,6 +4,17 @@
 
 Exemplo real do que o [prompt de QA](../../prompt.md) gera. É um exercício independente de estudo, feito como visitante na área pública do site. Não é um trabalho para o Airbnb nem tem vínculo com a empresa.
 
+## Entregas do teste
+
+| Etapa | Documento | Resultado |
+|---|---|---|
+| 1. Documento prévio | Esta página | Pendências em aberto |
+| 2. Relatório final | [PDF](relatorio-final/QA_Relatorio_Final_Busca_Airbnb.pdf) · [Word](relatorio-final/QA_Relatorio_Final_Busca_Airbnb.docx) | ❌ Reprovado: 6 cenários passaram e 3 falharam |
+| 3. Relatório de achados | [PDF](relatorio-final/QA_Achados_Busca_Airbnb.pdf) · [Word](relatorio-final/QA_Achados_Busca_Airbnb.docx) | 1 Erro e 2 Evolutivas |
+| Fluxograma final | [Imagem](relatorio-final/Fluxograma_Busca_Airbnb_Final.png) · [Mermaid](relatorio-final/Fluxograma_Busca_Airbnb_Final.mmd) | |
+
+O texto abaixo mostra o documento prévio como foi emitido, antes de resolver as pendências.
+
 > **Versão resumida.** O documento completo tem 28 prints. Aqui ficam 6, recortados para mostrar só a interface testada, sem fotos e anúncios de terceiros.
 
 ## 1. Identificação
@@ -149,7 +160,9 @@ flowchart TD
 - [ ] Repetir o CT09 ao menos 5 vezes, com a página já carregada
 - [ ] Validar a classificação dos achados dos CT05, CT07 e CT08
 
-**Veredito:** não emitido. O padrão não permite veredito com pendências em aberto.
+**Veredito nesta etapa:** não emitido. O padrão não permite veredito com pendências em aberto.
+
+**Como as pendências foram resolvidas, em 22/12/2026:** os requisitos foram aceitos como premissa do exercício, a classificação foi validada pelo solicitante e o CT09 funcionou em 5 de 5 repetições. Veja o [relatório final](relatorio-final/QA_Relatorio_Final_Busca_Airbnb.pdf).
 
 ---
 
